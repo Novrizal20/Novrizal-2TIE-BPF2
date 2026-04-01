@@ -1,0 +1,55 @@
+/* Styling untuk keseluruhan halaman */
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: #0d0d0d; /* Gelap pekat agar cahaya terlihat */
+    color: #e0e0e0;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Container utama dengan efek Glow */
+.card {
+    max-width: 600px;
+    margin: 20px auto;
+    background: #1a1a1a;
+    padding: 20px;
+    border-radius: 12px;
+    /* Efek cahaya di pinggir kartu */
+    border: 1px solid rgba(0, 123, 255, 0.3);
+    box-shadow: 0 0 20px rgba(0, 123, 255, 0.4), 0 0 40px rgba(0, 123, 255, 0.1);
+    text-align: center; 
+}
+
+/* Header utama dengan Neon Text */
+h1 {
+    color: #00d4ff;
+    text-align: center;
+    text-shadow: 0 0 8px rgba(0, 212, 255, 0.8), 0 0 15px rgba(0, 212, 255, 0.3);
+    letter-spacing: 2px;
+}
+
+/* Paragraf */
+p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #cccccc;
+}
+
+/* Garis pemisah bercahaya */
+hr {
+    border: none;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #00d4ff, transparent);
+    margin: 20px 0;
+    box-shadow: 0 0 10px rgba(0, 212, 255, 0.5);
+}
+
+/* Greeting bercahaya halus */
+small {
+    display: block;
+    font-style: italic;
+    text-align: center;
+    color: #00ffcc;
+    text-shadow: 0 0 5px rgba(0, 255, 204, 0.5);
+    margin-top: 15px;
+}
